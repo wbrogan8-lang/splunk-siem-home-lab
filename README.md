@@ -47,6 +47,8 @@ I used journalctl to collect the authentication logs and exported them into an a
 
 I created a dashboard using Splunk Dashboard Studio to visualize authentication activity. The dashboard includes four color-coded security metrics, an authentication activity timeline, and a chart showing privileged command activity.
 
+![Linux Authentication Security Dashboard](screenshots/09-security-dashboard.png)
+
 ## Security Alert
 
 I configured an hourly scheduled alert to detect sudo authentication events containing three or more incorrect password attempts.
@@ -58,8 +60,6 @@ The detection search successfully identified the failed authentication activity 
 This project helped me understand how security logs are generated, collected, indexed, and analyzed. I also learned that the number of log events does not always represent the actual number of authentication attempts.
 
 Creating the dashboard gave me a better understanding of how security analysts can use visualizations to monitor activity and identify events that may require further investigation.
-
-![Linux Authentication Security Dashboard](screenshots/09-security-dashboard.png)
 
 ## Lab Limitations and Future Improvements
 
